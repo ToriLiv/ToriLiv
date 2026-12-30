@@ -10,10 +10,9 @@
 
 <a href="https://toriliv.itch.io"><img src="./connect/itch.svg" alt="My games on itch.io" width="98%"/></a>
 
-<a href="https://github.com/ToriLiv"><img src="./connect/github.svg" alt="GitHub" width="24%"/></a>
-<a href="https://linkedin.com/in/olivia-victoria-amoss-quintanilla"><img src="./connect/linkedin.svg" alt="LinkedIn" width="24%"/></a>
-<a href="https://oliviavictoria.vercel.app/"><img src="./connect/portfolio.svg" alt="Portfolio" width="24%"/></a>
-<a href="mailto:oamossquintanilla@gmail.com"><img src="./connect/email.svg" alt="Email" width="24%"/></a>
+<a href="https://linkedin.com/in/olivia-victoria-amoss-quintanilla"><img src="./connect/linkedin.svg" alt="LinkedIn" width="32%"/></a>
+<a href="https://oliviavictoria.vercel.app/"><img src="./connect/portfolio.svg" alt="Portfolio" width="32%"/></a>
+<a href="mailto:oamossquintanilla@gmail.com"><img src="./connect/email.svg" alt="Email" width="32%"/></a>
 
 <br/>
 
@@ -22,7 +21,5 @@
 <a href="https://toriliv.itch.io/repercusion"><img src="./repercussion.svg" alt="Repercussion, a 2D survival thriller made with Unity" width="100%"/></a>
 
 <a href="https://github.com/ToriLiv?tab=repositories"><img src="https://img.shields.io/badge/See_all_repositories-c8a15a?style=for-the-badge&logo=github&logoColor=0d0b14"/></a>
-
-<sub>Thanks for stopping by </sub>
 
 </div>
