@@ -20,6 +20,10 @@
 
 <a href="https://toriliv.itch.io/repercusion"><img src="./repercussion.svg" alt="Repercussion, a 2D survival thriller made with Unity" width="100%"/></a>
 
-<a href="https://github.com/ToriLiv?tab=repositories"><img src="https://img.shields.io/badge/See_all_repositories-c8a15a?style=for-the-badge&logo=github&logoColor=0d0b14"/></a>
+<a href="https://github.com/ToriLiv?tab=repositories"><img src="./connect/repos.svg" alt="See all repositories" width="46%"/></a>
+
+<br/>
+
+<picture><img src="./footer.svg" alt="Thanks for stopping by" width="100%"/></picture>
 
 </div>
