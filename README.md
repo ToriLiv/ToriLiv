@@ -10,7 +10,7 @@
 
 <a href="https://toriliv.itch.io"><img src="./itch-card.svg" alt="My games on itch.io" width="100%"/></a>
 
-<a href="https://linkedin.com/in/olivia-victoria-amoss-quintanilla"><img src="./connect/linkedin.svg" alt="LinkedIn" width="33.33%"/></a><a href="https://oliviavictoria.vercel.app/"><img src="./connect/portfolio.svg" alt="Portfolio" width="33.33%"/></a><a href="mailto:oamossquintanilla@gmail.com"><img src="./connect/email.svg" alt="Email" width="33.33%"/></a>
+<a href="https://linkedin.com/in/olivia-victoria-amoss-quintanilla"><img src="./connect/linkedin.svg" alt="LinkedIn" width="33.33%"/></a><a href="https://oliviavictoria.vercel.app/"><img src="./connect/portfolio.svg" alt="Portfolio" width="33.33%"/></a><a href="https://oliviavictoria.vercel.app/#contact"><img src="./connect/email.svg" alt="Email" width="33.33%"/></a>
 
 <br/>
 
